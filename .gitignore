@@ -1,0 +1,20 @@
+# Large input raster (provide locally)
+data/*.tif
+data/*.tiff
+
+# Generated datasets, models, and maps
+data/weather.csv
+models/*.pkl
+outputs/*
+!outputs/.gitkeep
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environments and editor/OS files
+.venv/
+venv/
+.env
+.DS_Store
